@@ -1,0 +1,15 @@
+D:\03_hellow word\TEST_BasicC#_03\TEST_BasicC#_03\bin\Debug\net8.0\TEST_BasicC#_03.exe
+D:\03_hellow word\TEST_BasicC#_03\TEST_BasicC#_03\bin\Debug\net8.0\TEST_BasicC#_03.deps.json
+D:\03_hellow word\TEST_BasicC#_03\TEST_BasicC#_03\bin\Debug\net8.0\TEST_BasicC#_03.runtimeconfig.json
+D:\03_hellow word\TEST_BasicC#_03\TEST_BasicC#_03\bin\Debug\net8.0\TEST_BasicC#_03.dll
+D:\03_hellow word\TEST_BasicC#_03\TEST_BasicC#_03\bin\Debug\net8.0\TEST_BasicC#_03.pdb
+D:\03_hellow word\TEST_BasicC#_03\TEST_BasicC#_03\obj\Debug\net8.0\TEST_BasicC#_03.GeneratedMSBuildEditorConfig.editorconfig
+D:\03_hellow word\TEST_BasicC#_03\TEST_BasicC#_03\obj\Debug\net8.0\TEST_BasicC#_03.AssemblyInfoInputs.cache
+D:\03_hellow word\TEST_BasicC#_03\TEST_BasicC#_03\obj\Debug\net8.0\TEST_BasicC#_03.AssemblyInfo.cs
+D:\03_hellow word\TEST_BasicC#_03\TEST_BasicC#_03\obj\Debug\net8.0\TEST_BasicC#_03.csproj.CoreCompileInputs.cache
+D:\03_hellow word\TEST_BasicC#_03\TEST_BasicC#_03\obj\Debug\net8.0\TEST_BasicC#_03.sourcelink.json
+D:\03_hellow word\TEST_BasicC#_03\TEST_BasicC#_03\obj\Debug\net8.0\TEST_BasicC#_03.dll
+D:\03_hellow word\TEST_BasicC#_03\TEST_BasicC#_03\obj\Debug\net8.0\refint\TEST_BasicC#_03.dll
+D:\03_hellow word\TEST_BasicC#_03\TEST_BasicC#_03\obj\Debug\net8.0\TEST_BasicC#_03.pdb
+D:\03_hellow word\TEST_BasicC#_03\TEST_BasicC#_03\obj\Debug\net8.0\TEST_BasicC#_03.genruntimeconfig.cache
+D:\03_hellow word\TEST_BasicC#_03\TEST_BasicC#_03\obj\Debug\net8.0\ref\TEST_BasicC#_03.dll
